@@ -6,5 +6,5 @@ module top_module(
     assign y = b;
     assign z = c;
     // Can also be written as
-    // assign{w,x,y,z} = {a,b,b,c};
+    // assign{w,x,y,z} = {a,b,b,c}; 
 endmodule
