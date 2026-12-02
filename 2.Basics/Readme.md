@@ -32,3 +32,12 @@ When you have multiple assign statements, the **order** in which they appear in 
 One potential source of confusion that should perhaps be clarified now: The green arrows here represent connections between wires, but are not wires in themselves. The module itself already has 7 wires declared (named a, b, c, w, x, y, and z). This is because `input` and `output` declarations actually declare a wire unless otherwise specified. Writing `input wire` a is the same as input a. Thus, the assign statements are not creating wires, they are creating the connections between the 7 wires that already exist.
 
 ![alt text](Images/FourWire.png)
+
+## 3. NotGate
+
+**Goal**: Create a module that implements a NOT gate.
+
+This circuit is similar to wire, but with a slight difference. When making the connection from the wire in to the wire out we're going to implement an inverter (or "NOT-gate") instead of a plain wire.
+
+Use an assign statement. The assign statement will continuously drive the inverse of in onto wire out.Can be achieved using `~` operator or `!` sign.
+![alt text](Images/NotGate.png.png)
