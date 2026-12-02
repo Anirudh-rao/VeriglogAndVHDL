@@ -40,7 +40,8 @@ One potential source of confusion that should perhaps be clarified now: The gree
 This circuit is similar to wire, but with a slight difference. When making the connection from the wire in to the wire out we're going to implement an inverter (or "NOT-gate") instead of a plain wire.
 
 Use an assign statement. The assign statement will continuously drive the inverse of in onto wire out.Can be achieved using `~` operator or `!` sign.
-![alt text](Images/NotGate.png.png)
+
+![alt text](Images/NotGate.png)
 
 ## 4. AndGate
 **Goal**:Create a module that implements an AND gate.
@@ -49,4 +50,12 @@ This circuit now has three wires (a, b, and out). Wires a and b already have val
 
 Note that this circuit is very similar to the NOT gate, just with one more input. If it sounds different, it's because I've started describing signals as being driven (has a known value determined by something attached to it) or not driven by something. Input wires are driven by something outside the module. assign statements will drive a logic level onto a wire. As you might expect, a wire cannot have more than one driver (what is its logic level if there is?), and a wire that has no drivers will have an undefined value (often treated as 0 when synthesizing hardware).
 
-![alt text](Images/AndGate.png.png)
+![alt text](Images/AndGate.png)
+
+## 5. Nor Gate
+
+**Goal**:Create a module that implements a NOR gate. A NOR gate is an OR gate with its output inverted. A NOR function needs two operators when written in Verilog.
+
+An assign statement drives a wire (or "net", as it's more formally called) with a value. This value can be as complex a function as you want, as long as it's a combinational (i.e., memory-less, with no hidden state) function. An assign statement is a continuous assignment because the output is "recomputed" whenever any of its inputs change, forever, much like a simple logic gate.
+
+![alt text](Images/NorGate.png)
