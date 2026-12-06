@@ -59,3 +59,9 @@ Note that this circuit is very similar to the NOT gate, just with one more input
 An assign statement drives a wire (or "net", as it's more formally called) with a value. This value can be as complex a function as you want, as long as it's a combinational (i.e., memory-less, with no hidden state) function. An assign statement is a continuous assignment because the output is "recomputed" whenever any of its inputs change, forever, much like a simple logic gate.
 
 ![alt text](Images/NorGate.png)
+
+## 6. Xnor Gate
+
+Create a module that implements an XNOR gate.
+
+![alt text](Images/XnorGate.png.png)
