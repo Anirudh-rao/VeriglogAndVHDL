@@ -97,3 +97,17 @@ Implement the following circuit. Create two intermediate wires (named anything y
 If you're following the circuit structure in the diagram, you should end up with four assign statements, as there are four signals that need a value assigned.
 
 ![alt text](Images/DeclaringNot.png)
+
+## 7458 Chip
+
+In this section we will cover the final example for this module
+
+The 7458 is a chip with four AND gates and two OR gates. This problem is slightly more complex than 7420.
+
+Create a module with the same functionality as the 7458 chip. It has 10 inputs and 2 outputs. You may choose to use an assign statement to drive each of the output wires, or you may choose to declare (four) wires for use as intermediate signals, where each internal wire is driven by the output of one of the AND gates. For extra practice, try it both ways.
+
+![alt text](Images/7458Chip.png)
+
+With this we have completed the basics section.
+
+Moving on to 2.Vectors.
