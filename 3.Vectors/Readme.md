@@ -98,7 +98,7 @@ A 32-bit vector can be viewed as containing 4 bytes (bits [31:24], [23:16], etc.
 AaaaaaaaBbbbbbbbCcccccccDddddddd => DdddddddCcccccccBbbbbbbbAaaaaaaa
 This operation is often used when the endianness of a piece of data needs to be swapped, for example between little-endian x86 systems and the big-endian formats used in many Internet protocols.
 
-## Vector Gates
+### Vector Gates
 
 Build a circuit that has two 3-bit inputs that compute the bitwise-OR of the two vectors ,the logical-OR of the two vectors and the inverse(NOT) of both vectors Place the inverse of `b` in the upper half of `out_not`  (i.e., bits [5:3]), and the inverse of a in the lower half.
 
@@ -109,3 +109,15 @@ Earlier, we mentioned that there are bitwise and logical versions of the various
 Look at the simulation waveforms at how the bitwise-OR and logical-OR differ.
 
 ![alt text](Images/VectorGates.png)
+
+## 4. Gates4
+
+Build a combinational circuit with four inputs, in[3:0].
+
+There are 3 outputs:
+
+1. out_and: output of a 4-input AND gate.
+
+2. out_or: output of a 4-input OR gate.
+
+3. out_xor: output of a 4-input XOR gate.
