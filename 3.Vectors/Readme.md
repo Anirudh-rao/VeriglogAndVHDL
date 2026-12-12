@@ -148,3 +148,9 @@ assign out = {in[7:0], in[15:8]};       // This is different. The 16-bit vector 
 Given several input vectors, concatenate them together then split them up into several output vectors. There are six 5-bit input vectors: a, b, c, d, e, and f, for a total of 30 bits of input. There are four 8-bit output vectors: w, x, y, and z, for 32 bits of output. The output should be a concatenation of the input vectors followed by two 1 bits:
 
 ![alt text](Images/PartSelection.png)
+
+## 6. Reverse Bits
+
+Given an 8-bit input vector [7:0], reverse its bit ordering.
+
+**Note**: Verilog does not allow you to reverse a vector's bit order using a reversed part-select `(in[0:7])`.
